@@ -2,9 +2,9 @@ import sbt.*
 
 object Dependencies {
 
-  val bootstrapPlayVersion = "10.8.0"
-  val frontendPlayVersion = "13.16.0"
-  val hmrcMongoVersion = "2.14.0"
+  val bootstrapPlayVersion = "10.10.0"
+  val frontendPlayVersion = "13.19.0"
+  val hmrcMongoVersion = "2.15.0"
 
   val compile: Seq[ModuleID] = List(
     "uk.gov.hmrc" %% "bootstrap-frontend-play-30" % bootstrapPlayVersion,
@@ -13,7 +13,7 @@ object Dependencies {
     "uk.gov.hmrc" %% "play-json-union-formatter" % "1.24.0",
     "uk.gov.hmrc.mongo" %% "hmrc-mongo-play-30" % hmrcMongoVersion,
     "org.webjars.npm" % "accessible-autocomplete" % "3.0.1",
-    "commons-codec" % "commons-codec" % "1.22.1",
+    "commons-codec" % "commons-codec" % "1.23.0",
     "jakarta.xml.bind" % "jakarta.xml.bind-api" % "4.0.5"
   )
 

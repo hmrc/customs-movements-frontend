@@ -13,7 +13,7 @@ object Dependencies {
     "uk.gov.hmrc" %% "play-json-union-formatter" % "1.24.0",
     "uk.gov.hmrc.mongo" %% "hmrc-mongo-play-30" % hmrcMongoVersion,
     "org.webjars.npm" % "accessible-autocomplete" % "3.0.1",
-    "commons-codec" % "commons-codec" % "1.22.1",
+    "commons-codec" % "commons-codec" % "1.23.0",
     "jakarta.xml.bind" % "jakarta.xml.bind-api" % "4.0.5"
   )
 
